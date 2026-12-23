@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mockup 01 — Architectural Editorial · Africa Sport Infrastructure Innovation Prize</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FFFFFF; --text:#202523; --accent:#174D39; --rule:#C9CCCA; --muted:#5A605C; --white:#F4F5F4;
+  --display:'Manrope',system-ui,sans-serif; --body:'Inter',system-ui,sans-serif;
+  --gutter:28px; --margin:clamp(20px,4vw,56px); --section:clamp(56px,9vw,136px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{background:var(--bg);color:var(--text);font:400 17px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1440px;margin:0 auto;padding:0 var(--margin)}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--gutter)}
+@media(max-width:1023px){.grid{grid-template-columns:repeat(8,1fr)}}
+@media(max-width:639px){.grid{grid-template-columns:repeat(4,1fr);column-gap:16px}}
+
+/* TBC placeholder */
+.tbc{outline:1.5px dashed #B0702A;outline-offset:2px;background:rgba(176,112,42,.08);padding:0 .2em;border-radius:2px}
+.tbc-tag{display:inline-block;font:600 11px/1 var(--body);letter-spacing:.02em;background:#B0702A;color:#fff;padding:3px 6px;border-radius:2px;vertical-align:middle;margin-left:6px}
+
+/* mockup badge */
+.badge{position:fixed;right:12px;bottom:12px;z-index:50;background:var(--text);color:var(--bg);font:500 12px/1.3 var(--body);padding:8px 12px;border-radius:3px;max-width:260px}
+
+/* header */
+header{border-bottom:1px solid var(--text);background:var(--bg);position:sticky;top:0;z-index:20}
+.hdr{display:flex;align-items:center;gap:32px;height:76px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 15px/1.1 var(--display);letter-spacing:-.01em;max-width:190px}
+.logo-mark{width:40px;height:40px;border:1.5px dashed #B0702A;display:grid;place-items:center;font:600 9px var(--body);color:#B0702A;flex:none}
+nav ul{display:flex;gap:26px;list-style:none}
+nav a{text-decoration:none;font:500 15px var(--body)}
+nav a:hover{color:var(--accent)}
+.hdr-right{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:14px}
+.lang a{text-decoration:none;color:var(--muted)} .lang a[aria-current]{color:var(--text);font-weight:600;border-bottom:2px solid var(--accent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;font:600 15px var(--display);text-decoration:none;border-radius:2px;border:1.5px solid var(--accent);transition:background .2s,color .2s}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#0F3828}
+.btn-ghost{color:var(--accent)} .btn-ghost:hover{background:var(--accent);color:#fff}
+.menu-btn{display:none;background:none;border:1.5px solid var(--text);height:44px;padding:0 14px;font:600 14px var(--body)}
+@media(max-width:1100px){nav,.hdr-right .lang,.hdr-right .login{display:none}.menu-btn{display:block}.hdr-right{gap:10px}.hdr .btn{padding:0 14px;font-size:14px}}
+
+/* hero */
+.hero{padding:clamp(40px,7vw,96px) 0 var(--section)}
+.hero-copy{grid-column:1/6;align-self:end;padding-bottom:8px}
+.hero-img{grid-column:6/13}
+.org-line{font:500 15px var(--body);color:var(--muted);margin:-8px 0 28px}
+h1{font:700 clamp(2.75rem,6vw,6rem)/.98 var(--display);letter-spacing:-.035em;margin-bottom:28px}
+.sub{font-size:18px;max-width:46ch;margin-bottom:32px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:40px}
+.count{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;border-top:1px solid var(--rule);padding-top:16px;align-items:baseline}
+.count b{font:700 48px/1 var(--display);font-variant-numeric:tabular-nums;letter-spacing:-.02em;color:var(--accent)}
+.count span{font-size:14px;color:var(--muted)}
+.ph{background:#EDEEED;border:1.5px dashed #B0702A;display:flex;align-items:center;justify-content:center;text-align:center;color:#6B5A43;font:500 14px/1.5 var(--body);padding:24px}
+.hero-img .ph{aspect-ratio:7/6}
+.caption{display:flex;justify-content:space-between;gap:16px;font-size:13px;color:var(--muted);border-bottom:1px solid var(--rule);padding:10px 0}
+@media(max-width:1023px){.hero-copy{grid-column:1/-1}.hero-img{grid-column:1/-1;margin-top:40px}}
+
+/* section scaffolding */
+section.block{padding:var(--section) 0;border-top:1px solid var(--text)}
+.sec-head{grid-column:1/5}
+.sec-head h2{font:700 clamp(1.75rem,3vw,2.6rem)/1.08 var(--display);letter-spacing:-.02em}
+.sec-body{grid-column:6/13}
+@media(max-width:1023px){.sec-head,.sec-body{grid-column:1/-1}.sec-head{margin-bottom:28px}}
+.prose p{max-width:62ch;margin-bottom:1.1em}
+.pull{font:600 clamp(1.5rem,2.4vw,2rem)/1.2 var(--display);letter-spacing:-.015em;color:var(--accent);margin:8px 0 28px}
+
+/* metric rows (line separated) */
+.metrics{border-top:1px solid var(--text);margin-bottom:40px}
+.metric{display:grid;grid-template-columns:minmax(140px,1fr) 2fr;gap:24px;padding:18px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.metric b{font:700 clamp(1.6rem,2.6vw,2.25rem)/1 var(--display);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.metric span{font-size:15px;color:var(--muted)}
+
+/* challenge index */
+.index{grid-column:1/-1;border-top:1px solid var(--text);margin-top:48px}
+.entry{display:grid;grid-template-columns:72px 1fr 1.4fr auto;gap:24px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--rule);text-decoration:none}
+.entry .n{font:700 28px/1 var(--display);color:var(--accent);font-variant-numeric:tabular-nums}
+.entry h3{font:700 19px/1.25 var(--display);letter-spacing:-.01em}
+.entry p{font-size:15px;color:var(--muted);max-width:56ch}
+.entry .go{font:600 14px var(--display);color:var(--accent);white-space:nowrap;border-bottom:1.5px solid currentColor}
+.entry:hover h3{color:var(--accent)}
+@media(max-width:900px){.entry{grid-template-columns:52px 1fr}.entry p,.entry .go{grid-column:2}}
+
+/* panorama */
+.pano .ph{aspect-ratio:21/8;margin-bottom:0}
+@media(max-width:639px){.pano .ph{aspect-ratio:4/3}}
+
+/* rewards */
+.reward{display:grid;grid-template-columns:40px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid var(--rule)}
+.reward .i{font:600 14px var(--display);color:var(--muted);padding-top:3px}
+.grand{font:700 clamp(2.4rem,5vw,4.5rem)/1 var(--display);letter-spacing:-.03em;color:var(--accent);margin-bottom:12px}
+
+/* jury */
+.jury-card{display:block;max-width:72ch}
+.jury-card .ph{aspect-ratio:4/5;font-size:12px}
+@media(max-width:639px){.jury-card{grid-template-columns:1fr}.jury-card .ph{max-width:200px}}
+
+/* closing + footer */
+.closing{background:var(--accent);color:#fff;padding:var(--section) 0}
+.closing h2{grid-column:1/8;font:700 clamp(2.2rem,4.5vw,4rem)/1.02 var(--display);letter-spacing:-.03em}
+.closing .act{grid-column:9/13;align-self:end;display:flex;flex-direction:column;gap:16px}
+.closing .btn{background:#fff;color:var(--accent);border-color:#fff}
+@media(max-width:1023px){.closing h2,.closing .act{grid-column:1/-1}.closing .act{margin-top:32px}}
+footer{padding:64px 0 96px;font-size:14px}
+.f-logos{grid-column:1/6;display:flex;gap:16px}
+.f-logos .ph{width:140px;height:64px;font-size:12px;padding:8px}
+.f-links{grid-column:7/13;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.f-links h4{font:600 13px var(--display);color:var(--muted);margin-bottom:10px}
+.f-links a{display:block;text-decoration:none;padding:4px 0}
+.f-links a:hover{color:var(--accent)}
+@media(max-width:1023px){.f-logos,.f-links{grid-column:1/-1}.f-links{margin-top:32px;grid-template-columns:1fr 1fr}}
+.legal{border-top:1px solid var(--rule);margin-top:48px;padding-top:16px;color:var(--muted);font-size:13px}
+/* home photos (proposed, pending ACG approval) */
+.home-photo{display:block;width:100%;object-fit:cover;background:#EDEEED}
+.pano-photo{aspect-ratio:21/8}
+@media(max-width:639px){.pano-photo{aspect-ratio:4/3}}
+</style>
+</head>
+<body>
+<div class="badge" role="note">Mockup 01: Architectural Editorial<br>Dashed = TBC / not yet confirmed by ACG</div>
+
+<header>
+  <div class="wrap hdr">
+    <a class="logo" href="#"><span class="logo-mark">LOGO<br>TBC</span>Africa Sport Infrastructure Innovation Prize</a>
+    <nav aria-label="Main"><ul>
+      <li><a href="#">The Prize</a></li><li><a href="#challenges">Challenges</a></li><li><a href="#prizes">Prizes</a></li>
+      <li><a href="#">How to Enter</a></li><li><a href="#jury">Jury</a></li><li><a href="#">FAQ</a></li>
+    </ul></nav>
+    <div class="hdr-right">
+      <span class="lang"><a href="#" aria-current="true">EN</a> / <a href="#" lang="fr">FR</a></span>
+      <a class="login" href="#">Log in <span class="tbc-tag">label TBC</span></a>
+      <a class="btn btn-primary" href="#">Submit your idea</a>
+      <button class="menu-btn" aria-label="Open menu">Menu</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap grid">
+      <div class="hero-copy">
+                <h1>Build the future of sport in Africa.</h1>
+        <p class="sub">The Africa Sport Infrastructure Innovation Prize invites the world's boldest thinkers to solve 10 challenges facing sport and entertainment districts across Africa. Grand prize: USD <span class="tbc">[amount]</span><span class="tbc-tag">TBC</span></p>
+        <p class="org-line">African Collaborations Group, with strategic partner APO Group</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#">Submit your idea</a>
+          <a class="btn btn-ghost" href="#challenges">Explore the challenges</a>
+        </div>
+        <div class="count">
+          <b data-days>—</b>
+          <span>Submissions close in <span data-days-text>[X]</span> days (<span class="tbc">15 April 2027</span>)<span class="tbc-tag">date TBC</span></span>
+        </div>
+      </div>
+      <figure class="hero-img">
+        <div class="ph">Establishing stadium photograph or approved architectural render<br><strong>Hero image or video — TBC, supplied by ACG</strong></div>
+        <figcaption class="caption"><span class="tbc">Location, project status, image type</span><span>Caption required (concept renders labelled as concepts)</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="why">
+    <div class="wrap grid">
+      <div class="sec-head"><h2 id="why">Why this prize</h2></div>
+      <div class="a-year"><div class="metrics">
+          <div class="metric"><b>USD 20 billion</b><span>Africa's sports economy, projected by 2035</span></div>
+          <div class="metric"><b>25 days</b><span>a year a standalone stadium is used</span></div>
+          <div class="metric"><b>340 days</b><span>a year it stands empty</span></div>
+        </div>{{art:01/year.svg||A year drawn as 365 marks. 25 are marked as used and 340 as empty.}}</div>
+      <div class="sec-body prose">
+        <p>Africa's sports economy is projected to reach USD 20 billion by 2035. Yet the continent continues to build standalone stadiums used 25 days a year and empty for the remaining 340.</p>
+        <p class="pull">The model has failed.</p>
+        <p>What Africa needs is integrated sport and entertainment districts designed to operate 365 days a year, financially self-sustaining, and capable of generating revenue, jobs, and lasting economic impact. The Africa Sport Infrastructure Innovation Prize exists to accelerate that transition.</p>
+        <p>The Africa Sport Infrastructure Innovation Prize invites entrepreneurs, architects, planners, technologists, academics and students anywhere in the world to bring the ideas that will make that happen.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block a-district pano" aria-labelledby="gateway">
+    <div class="wrap">
+      {{art:01/district.svg||Axonometric drawing of a sport and entertainment district around a stadium}}
+      <p class="caption"><span>Illustrative drawing, not an ACG project</span><span></span></p>
+    </div>
+    <div class="wrap grid" style="margin-top:56px">
+      <div class="sec-head"><h2 id="gateway">A gateway to real projects</h2></div>
+      <div class="sec-body prose"><p style="font-size:20px">ACG is developing integrated sport and entertainment districts across Africa. The Prize is how we find the ideas, partners and talent to shape them. The winner, the finalists and other standout entrants may be invited to work with ACG on real projects.</p></div>
+    </div>
+  </section>
+
+  <section class="block" id="challenges" aria-labelledby="ch">
+    <div class="wrap grid">
+      <div class="sec-head"><h2 id="ch">10 challenges, one goal</h2></div>
+      <div class="sec-body prose"><p style="font-size:20px">Every challenge points to the same objective: sport and entertainment infrastructure in Africa that is financially sustainable.</p></div>
+      <div class="index" data-challenges></div>
+    </div>
+  </section>
+
+  <section class="block" id="prizes" aria-labelledby="win">
+    <div class="wrap grid">
+      <div class="sec-head"><h2 id="win">What winners receive</h2></div><figure class="a-side">{{img:E}}<figcaption class="caption"><span>Kigali Arena, Rwanda, existing venue, not an ACG project</span><span>Ifeoluwa B. / Unsplash, proposed <span class="x-tag">ACG approval TBC</span></span></figcaption></figure>
+      <div class="sec-body">
+        <p class="grand">USD <span class="tbc">[amount]</span><span class="tbc-tag">TBC</span></p>
+        <div style="border-top:1px solid var(--text)">
+          <div class="reward"><span>Grand prize of USD <span class="tbc">[amount]</span></span></div>
+          <div class="reward"><span>One year of free press release distribution by APO Group for the winner</span></div>
+          <div class="reward"><span>A speaking invitation to World Football Summit Africa, all expenses paid</span></div>
+          <div class="reward"><span>Continental visibility through APO Group's network of more than 450,000 journalists across 54 African markets</span></div>
+          <div class="reward"><span>The opportunity to explore taking the idea forward with ACG on its projects</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="jury" aria-labelledby="jh">
+    <div class="wrap grid">
+      <div class="sec-head"><h2 id="jh">Judged by an independent international jury</h2></div>
+      <div class="sec-body">
+        <div class="jury-card">
+          
+          <div class="prose">
+            <p>Entries are assessed by an independent international jury chaired by Fatma Samoura, Former Secretary General of FIFA (2016 to 2023) and Senate Member of the Fédération Internationale de l'Automobile (FIA). Jurors are drawn exclusively from ACG's Advisory Board and bring expertise from sport, government, finance, infrastructure, academia and business, in Africa and beyond.</p>
+            <p style="font-size:14px;color:var(--muted)">The chair's name appears from <span class="tbc">3 March 2027</span><span class="tbc-tag">date TBC</span></p>
+            <a class="btn btn-ghost" href="#">Meet the jury</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="closing">
+    <div class="wrap grid">
+      <h2>Build the future of sport in Africa.</h2>
+      <div class="act">
+        <a class="btn" href="#">Submit your idea</a>
+        <span style="font-size:14px;opacity:.85">Submissions close <span class="tbc" style="color:#fff">15 April 2027</span>, 23:59 GMT</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap grid">
+    <div class="f-logos"><div class="ph">ACG logo<br>TBC</div><div class="ph">APO Group logo<br>TBC</div></div>
+    <div class="f-links">
+      <div><h4>The Prize</h4><a href="#">Official Rules</a><a href="#">Privacy Policy</a><a href="#">Contact</a></div>
+      <div><h4>Follow</h4><a href="#" class="tbc">Social links TBC</a></div>
+      <div><h4>Language</h4><a href="#">English</a><a href="#" lang="fr">Français</a></div>
+    </div>
+    <p class="legal" style="grid-column:1/-1">Africa Sport Infrastructure Innovation Prize, organised by African Collaborations Group (ACG), with strategic partner APO Group</p>
+  </div>
+</footer>
+
+<script>
+const C=[["Revenue Innovation","How would you ensure a sport and entertainment district in an African city generates revenue 365 days a year?"],["Technology & Smart Districts","How can technology make a sport district smarter, greener, and more profitable?"],["Entertainment Programming","What entertainment programming model would fill a 15,000-seat arena in Africa 200 nights a year?"],["Job Creation & Local Economy","How can a sport district create 5,000 permanent jobs in a city of one million people?"],["Financial Innovation","What financial innovation could make sport infrastructure in Africa self-sustaining without public subsidy?"],["Hospitality & Tourism Integration","How would you design a hospitality ecosystem within a sport district that maximises occupancy and visitor spend year-round?"],["Youth & Talent Development","What academy and training model within a sport district would produce the highest return on investment, both in talent and in revenue?"],["Broadcast, Media & Content","How can a sport district generate its own content and media revenue streams independently from third-party broadcasters?"],["Sustainability & Climate Resilience","How would you design a sport district in a tropical African climate to achieve net-zero operations while remaining commercially viable?"],["Naming Rights, Sponsorship & Brand Partnerships","What sponsorship and brand partnership architecture would maximise commercial revenue across all assets within a sport district?"]];
+document.querySelector('[data-challenges]').innerHTML=C.map((c,i)=>`<a class="entry" href="#challenges"><span class="n">${i+1}</span><span class="a-thumb"><img class="art" src="../shared/art/01/c${i+1}.svg" alt=""></span><h3>${c[0]}</h3><p>${c[1]}</p><span class="go">Enter this challenge</span></a>`).join('');
+const d=Math.max(0,Math.ceil((Date.UTC(2027,3,15,23,59)-Date.now())/864e5));
+document.querySelectorAll('[data-days],[data-days-text]').forEach(e=>e.textContent=d);
+</script>
+</body>
+</html>

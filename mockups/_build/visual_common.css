@@ -1,0 +1,24 @@
+
+/* ==== visual layer: shared (visual_common.css) ==== */
+.art{display:block;width:100%;height:auto}
+/* unconfirmed content stays marked, but as an underline and an outlined tag so it no longer outweighs the design */
+.tbc,.on-dark .tbc,.dark .tbc{outline:none;background:none;border-radius:0;padding:0;text-decoration:underline dashed var(--x-tbc) 2px;text-underline-offset:.22em}
+.grand .tbc,.prize-amt .tbc,.amt .tbc,.big .tbc,.amount .tbc{text-decoration-thickness:3px;text-underline-offset:.12em;white-space:nowrap}
+.x-tag,.tbc-tag{background:none;color:inherit;border:1px solid currentColor;opacity:.75;padding:2px 5px}
+h1,h2,h3{text-wrap:balance}
+p{text-wrap:pretty}
+.v-credits{margin-top:32px;font-size:12px;line-height:1.5;max-width:110ch;opacity:.75}
+.x-main .tbc,.x-main .x-h.tbc,.x-main h3 .tbc{outline:none!important;background:none!important;padding:0!important}
+.x-main p.tbc{justify-self:start}
+@media(max-width:639px){
+  .hdr{gap:8px!important}
+  .hdr .logo{font-size:12px!important;gap:8px!important;min-width:0}
+  .hdr .btn{white-space:nowrap;padding:0 11px!important;font-size:13px!important;letter-spacing:0}
+  .hdr .menu,.hdr .menu-btn{padding:0 10px!important;font-size:13px!important}
+}
+/* Ceremony replay: play control and its note centred together */
+.x-inner :is(.ph,.x-ph):has(> .x-play){display:grid!important;align-content:center;justify-items:center;text-align:center;padding-top:96px;position:relative}
+.x-inner :is(.ph,.x-ph) > .x-play{inset:auto;position:absolute!important;left:50%;top:calc(50% - 28px);transform:translate(-50%,-50%)!important;margin:0!important;display:grid;place-items:center}
+.x-inner .x-cite{margin-top:28px!important}
+@media(max-width:639px){.x-inner :is(.ph,.x-ph):has(> .x-play){padding:88px 16px 0}}
+.x-inner :is(.s-wname,.p-name,.c-name)+.x-cite{padding-top:14px}
